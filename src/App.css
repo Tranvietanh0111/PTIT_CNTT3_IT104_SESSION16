@@ -1,0 +1,68 @@
+.div {
+    display: flex;
+    gap: 10px;
+}
+
+.Primary {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+}
+
+.Secondary {
+    background-color: gray;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+}
+
+.Success {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+}
+
+.Danger {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+}
+
+.Warning {
+    background-color: orange;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+}
+
+.Info {
+    background-color: lightblue;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+}
+
+.Light {
+    background-color: lightgray;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+}
+
+.Dark {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+}
+
+.Link {
+    background-color: transparent;
+    color: blue;
+    border: none;
+    padding: 10px 20px;
+    text-decoration: underline;
+}
